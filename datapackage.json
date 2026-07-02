@@ -1,0 +1,68 @@
+{
+  "name": "steuersuender-2026",
+  "title": "Digital Tax Transparency in Germany 2026",
+  "description": "How confident German taxpayers feel about correctly declaring platform (eBay, Vinted, Airbnb) and crypto (Coinbase, Bitpanda) income now that providers report it automatically under the PStTG and KStTG, broken down by age and gender. Representative Norstat survey, n=1,010, January 2026.",
+  "homepage": "https://www.buchhaltungsbutler.de/steuersuender-2026/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Norstat (representative survey, n=1,010, January 2026, commissioned by BuchhaltungsButler & DataPulse Research)"
+    },
+    {
+      "title": "BuchhaltungsButler & DataPulse Research",
+      "path": "https://www.buchhaltungsbutler.de/steuersuender-2026/"
+    }
+  ],
+  "keywords": [
+    "tax",
+    "germany",
+    "crypto",
+    "platform-economy",
+    "tax-compliance",
+    "survey",
+    "psttg",
+    "open-data"
+  ],
+  "resources": [
+    {
+      "name": "tax-uncertainty-survey-2026",
+      "path": "data/tax_uncertainty_survey_2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "segment",
+            "type": "string"
+          },
+          {
+            "name": "base_n",
+            "type": "integer"
+          },
+          {
+            "name": "full_overview_pct",
+            "type": "number"
+          },
+          {
+            "name": "secure_with_effort_pct",
+            "type": "number"
+          },
+          {
+            "name": "rather_unsure_pct",
+            "type": "number"
+          },
+          {
+            "name": "overwhelmed_pct",
+            "type": "number"
+          }
+        ]
+      }
+    }
+  ]
+}
